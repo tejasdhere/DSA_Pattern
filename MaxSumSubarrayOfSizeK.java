@@ -1,3 +1,5 @@
+package src;
+
 public class MaxSumSubarrayOfSizeK {
     public static void main(String[] args) {
 

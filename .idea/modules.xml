@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ProjectModuleManager">
+    <modules>
+      <module fileurl="file://$PROJECT_DIR$/DSA_Pattern.iml" filepath="$PROJECT_DIR$/DSA_Pattern.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Two_Poniter/Two_Poniter.iml" filepath="$PROJECT_DIR$/Two_Poniter/Two_Poniter.iml" />
+    </modules>
+  </component>
+</project>
