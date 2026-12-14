@@ -1,11 +1,11 @@
-package src;
+
 
 public class MinimumSizeSubarraySum {
 
     public static void main(String[] args) {
 
         int[] arr={2,3,1,2,4,3};
-        int target=7;
+        int target=50;
 
         System.out.println(minSubArrayLen(target,arr));
     }
@@ -16,24 +16,25 @@ public class MinimumSizeSubarraySum {
         int right=0;
         int n=arr.length;
         int sum=0;
-       int res=Integer.MAX_VALUE;
-
+        int res=Integer.MAX_VALUE;
 
         while(right < n){
 
             sum= sum +arr[right];
 
-            if(sum >= target){
+            while(sum >= target){
                 int length= right-left+1;
                 res = Math.min(res,length);
 
+                sum=sum-arr[left];
+
                 left++;
             }
-            else right++;
+            right++;
 
 
         }
-
+        if (res == Integer.MAX_VALUE) return 0;
         return res;
 
     }
